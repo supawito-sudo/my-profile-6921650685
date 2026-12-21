@@ -1,3 +1,3 @@
 # my-profile
 
-My profile website
+My personal profile page built with HTML
